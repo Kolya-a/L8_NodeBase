@@ -1,0 +1,22 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "description": "Laboratory work Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --exec \"dotenv -e .env.development -- node\" index.js",
+    "build": "dotenv -e .env.production -- node index.js",
+    "deploy": "dotenv -e .env.domain -- node index.js",
+    "bcrypt": "node bcrypt/index.js",
+    "fs:test": "node files/test.js",
+    "use": "dotenv -e .env.development -- node use.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "dotenv-cli": "^11.1.0",
+    "nodemon": "^3.1.0"
+  }
+}
